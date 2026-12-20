@@ -18,3 +18,5 @@ int main() {
     std::cout << sayi << "\n";
     return 0;
 }
+## Kaynak
+[sinanilyas/cpp - 21 rastgele sayi uretme](https://github.com/sinanilyas/cpp/tree/master/Windows/21%20rastgele%20sayi%20uretme)
